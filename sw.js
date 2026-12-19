@@ -1,5 +1,5 @@
 /* 生活档案 PWA · Service Worker（由 pwa/build_pwa.py 自动生成，勿手改） */
-const VERSION = '311433bd3a';
+const VERSION = '8b11dab9b3';
 const CACHE = 'life-profile-' + VERSION;
 const ASSETS = ['./', './index.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
